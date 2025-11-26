@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BharatChain Microfinance</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Hackathon Tip: This is your app's "face" – judges will see this first. Make it look rural and trustworthy! -->
+</head>
+<body>
+    <!-- Header: Like the title slide in your presentation. Shows the app name and a progress bar to guide users. -->
+    <header>
+        <h1>🌾 BharatChain Microfinance</h1>
+        <p>Empowering Rural Entrepreneurs with AI & Web3</p>
+        <!-- Progress Flow: Visual steps from your Slide 5. Helps users (and judges) understand the flow easily. -->
+        <div id="progress-flow">
+            <div class="step active" data-step="1">🔗 Connect Wallet</div>
+            <div class="step" data-step="2">🤖 Check Score</div>
+            <div class="step" data-step="3">💰 Request Loan</div>
+            <div class="step" data-step="4">📊 Dashboard</div>
+        </div>
+    </header>
+
+    <!-- Main Container: Holds all sections in a grid. Responsive like your Slide 8 deployment plan. -->
+    <main class="container">
+        <!-- Wallet Section: First step – like decentralized KYC from Slide 7. -->
+        <section id="wallet-section" class="card">
+            <h2>🔗 Decentralized KYC</h2>
+            <p>Connect your wallet for secure, paperless identity. No documents needed!</p>
+            <button id="connect-wallet" class="btn-primary">Connect Wallet (MetaMask)</button>
+            <p id="wallet-status" class="status">Not connected</p>
+        </section>
+
+        <!-- Credit Score Section: AI magic from Slide 3. Shows trust-based score visually. -->
+        <section id="credit-score-section" class="card">
+            <h2>🤖 AI Credit Score</h2>
+            <p>Your trust-based score from community data. Higher score = better loan chances!</p>
+            <div id="score-display">
+                <div id="score-bar"></div>
+                <span id="score-text">Connect wallet to view</span>
+            </div>
+        </section>
+
+        <!-- Loan Request Section: Core feature from Slide 5. Users apply here. -->
+        <section id="loan-request-section" class="card">
+            <h2>💰 Request Loan</h2>
+            <p>Apply for transparent, blockchain-secured loans. Quick and fair!</p>
+            <form id="loan-form">
+                <input type="number" id="loan-amount" placeholder="Amount (e.g., 1000)" required>
+                <input type="text" id="loan-purpose" placeholder="Purpose (e.g., Farming)" required>
+                <button type="submit" class="btn-primary">Submit Request</button>
+            </form>
+            <p id="loan-result" class="status"></p>
+        </section>
+
+        <!-- Dashboard Section: Tracks everything from Slide 11. Shows loans and rewards. -->
+        <section id="dashboard-section" class="card">
+            <h2>📊 Loan Dashboard</h2>
+            <p>Track your loans, repayments, and rewards. Earn tokens for good behavior!</p>
+            <div id="loans-list"></div>
+        </section>
+    </main>
+
+    <!-- Script: Links to our JavaScript logic. This makes everything interactive. -->
+    <script src="script.js"></script>
+</body>
+</html>

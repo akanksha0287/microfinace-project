@@ -1,0 +1,197 @@
+/* Global Styles: Basic setup for the whole page. Think of this as the "foundation" of your design. */
+* {
+    margin: 0; /* Removes default spacing */
+    padding: 0; /* Removes default spacing */
+    box-sizing: border-box; /* Makes sizing easier – like a box that includes padding */
+}
+
+/* Body: The background and text style. Eye-catching gradient to show "growth" for rural users. */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Clean, readable font */
+    background: linear-gradient(135deg, #74b9ff, #a29bfe); /* Blue-purple gradient – attractive and modern */
+    color: #2d3436; /* Dark text for readability */
+    line-height: 1.6; /* Space between lines */
+    min-height: 100vh; /* Full screen height */
+    padding: 10px; /* Small padding around edges */
+}
+
+/* Header: Top section with title and progress. Green theme for "trust" and "nature". */
+header {
+    text-align: center; /* Centers everything */
+    background: linear-gradient(135deg, #00b894, #00cec9); /* Green gradient – feels rural and trustworthy */
+    color: white; /* White text on green */
+    padding: 20px; /* Space inside */
+    border-radius: 15px; /* Rounded corners */
+    margin-bottom: 20px; /* Space below */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Shadow for depth */
+    animation: fadeIn 1s ease-in; /* Fades in smoothly – eye-catching! */
+}
+
+header h1 {
+    font-size: 2rem; /* Big title */
+    margin-bottom: 10px; /* Space below */
+}
+
+/* Progress Flow: Steps from Slide 5. Shows user progress visually. */
+#progress-flow {
+    display: flex; /* Side-by-side layout */
+    justify-content: center; /* Centers items */
+    gap: 10px; /* Space between steps */
+    margin-top: 15px; /* Space above */
+    flex-wrap: wrap; /* Wraps on small screens */
+}
+
+.step {
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+    padding: 10px 15px; /* Space inside */
+    border-radius: 20px; /* Rounded */
+    font-size: 0.9rem; /* Small text */
+    transition: all 0.3s ease; /* Smooth changes on hover */
+}
+
+.step.active {
+    background: white; /* Full white when active */
+    color: #00b894; /* Green text */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Shadow for highlight */
+}
+
+/* Container and Cards: Main layout. Cards are like "boxes" for each section. */
+.container {
+    display: grid; /* Grid layout for responsiveness */
+    grid-template-columns: 1fr; /* One column by default */
+    gap: 20px; /* Space between cards */
+    max-width: 1200px; /* Max width for large screens */
+    margin: 0 auto; /* Centers the container */
+}
+
+.card {
+    background: white; /* White background for contrast */
+    padding: 25px; /* Space inside */
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effects */
+    animation: slideUp 0.8s ease-out; /* Slides up on load – attractive animation */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Lifts on hover */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Bigger shadow */
+}
+
+.card h2 {
+    margin-bottom: 10px; /* Space below headings */
+    color: #00b894; /* Green headings */
+}
+
+/* Buttons: Primary actions. Gradient and hover for eye-catching feel. */
+.btn-primary {
+    background: linear-gradient(135deg, #00b894, #55a3ff); /* Green-blue gradient */
+    color: white; /* White text */
+    border: none; /* No border */
+    padding: 12px 20px; /* Space inside */
+    border-radius: 25px; /* Very rounded */
+    cursor: pointer; /* Hand cursor on hover */
+    font-size: 1rem; /* Normal size */
+    transition: all 0.3s ease; /* Smooth changes */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Shadow */
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #00cec9, #74b9ff); /* Lighter on hover */
+    transform: scale(1.05); /* Slightly bigger */
+}
+
+/* Form and Inputs: For loan requests. Focus effects to guide users. */
+input {
+    width: 100%; /* Full width */
+    padding: 12px; /* Space inside */
+    margin: 10px 0; /* Space around */
+    border: 2px solid #ddd; /* Light border */
+    border-radius: 10px; /* Rounded */
+    font-size: 1rem; /* Readable */
+    transition: border-color 0.3s ease; /* Smooth border change */
+}
+
+input:focus {
+    border-color: #00b894; /* Green on focus */
+    outline: none; /* Removes default outline */
+}
+
+/* Credit Score Progress Bar: Visual bar from Slide 7. Animates to show score. */
+#score-display {
+    position: relative; /* For positioning text */
+    height: 30px; /* Fixed height */
+    background: #ecf0f1; /* Light gray background */
+    border-radius: 15px; /* Rounded */
+    overflow: hidden; /* Hides overflow */
+    margin-top: 10px; /* Space above */
+}
+
+#score-bar {
+    height: 100%; /* Full height */
+    background: linear-gradient(90deg, #00b894, #00cec9); /* Green gradient fill */
+    width: 0%; /* Starts empty */
+    transition: width 1s ease; /* Smooth animation */
+}
+
+#score-text {
+    position: absolute; /* Over the bar */
+    top: 50%; /* Centers vertically */
+    left: 50%; /* Centers horizontally */
+    transform: translate(-50%, -50%); /* Perfect center */
+    font-weight: bold; /* Bold text */
+    color: #2d3436; /* Dark color */
+}
+
+/* Dashboard: Lists loans. Each loan is a card-like div. */
+#loans-list div {
+    background: #f8f9fa; /* Light background */
+    padding: 15px; /* Space inside */
+    margin: 10px 0; /* Space between */
+    border-radius: 10px; /* Rounded */
+    border-left: 5px solid #00b894; /* Green left border */
+    transition: background 0.3s ease; /* Smooth hover */
+}
+
+#loans-list div:hover {
+    background: #e9ecef; /* Slightly darker on hover */
+}
+
+.status {
+    margin-top: 10px; /* Space above */
+    font-weight: bold; /* Bold */
+    color: #e17055; /* Orange-red for alerts */
+}
+
+/* Animations: Keyframes for fade-in and slide-up effects. Makes it eye-catching. */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); } /* Starts invisible and above */
+    to { opacity: 1; transform: translateY(0); } /* Ends visible and in place */
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); } /* Starts below */
+    to { opacity: 1; transform: translateY(0); } /* Slides up */
+}
+
+/* Responsiveness: Changes layout for different screen sizes (like Slide 8). */
+@media (min-width: 768px) { /* Tablets and up */
+    .container {
+        grid-template-columns: repeat(2, 1fr); /* Two columns */
+    }
+    header h1 {
+        font-size: 2.5rem; /* Bigger title */
+    }
+    .step {
+        font-size: 1rem; /* Bigger steps */
+    }
+}
+
+@media (min-width: 1024px) { /* Desktops */
+    .container {
+        grid-template-columns: repeat(4, 1fr); /* Four columns */
+    }
+    #progress-flow {
+        gap: 20px; /* More space between steps */
+    }
+}
